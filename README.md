@@ -1,104 +1,71 @@
-# Calculators, Tools & Games
+# Unsere Erde
 
-*Döner mit alles – Internet ohne Kekse.*
+Flaggen sehen, Länder auf der Weltkarte finden – heute mit allen 197 Ländern, damals mit den großen Reichen von Ägypten bis zu den Inka. Ein einzelnes HTML-Dokument, ohne Server, ohne Tracking, ohne Werbung, ohne Popups, ohne externe Abhängigkeiten.
 
-Übersichtsseite von tangomike. Alles an einem Ort: nützliche Rechner, kleine
-Werkzeuge und Spiele, ganz ohne Datenkraken, Tracking, Werbung und Popups. Ein
-einzelnes HTML-Dokument, ohne Server, ohne externe Abhängigkeiten.
-
-**Live:** https://www.btm404.de/
+**Live:** https://www.btm404.de/UnsereErde/
 
 ---
 
-## Was die Seite kann
+## Was die Anwendung kann
 
 | Bereich | Funktion |
 |---------|----------|
-| **Kopf** | Oben links Menü und Lupe, rechts „Teilen“ und das Zahnrad; darunter ein Gruß zur Jahreszeit, das Logo btm404 und der Titel. |
-| **Teilen** | Der Knopf oben rechts gibt die Adresse https://www.btm404.de/ an die Teilen-Funktion des Geräts weiter (Messenger, Mail …); wo es die nicht gibt, wird die Adresse in die Zwischenablage kopiert. |
-| **Gruß** | Groß und farbig über dem Logo; wechselt nach Datum: „Frohe Weihnachten“ (1. Advent bis 26.12.), „Guten Rutsch“ (27.–31.12.), „Frohes neues Jahr“ (1.–13.1.), „Kölle Alaaf“ (11.11. sowie 14.1. bis Aschermittwoch), „Frohe Ostern“, „Frohe Pfingsten“; sonst „Übersicht“. |
-| **Deko** | Wechselt nach Datum: Schneefall, Weihnachtsmütze und Sterne (15.11.–26.12.; der Schnee bleibt unten im Kopfbereich liegen, solange die Seite offen ist), Feuerwerk und Partyhut (27.12.–13.1.), Konfetti und Karnevalsmütze (14.1. bis Aschermittwoch), Hasenohren und Ostereier (drei Wochen vor bis Mittwoch nach Ostern); sonst keine. |
-| **Abreißkalender** | Zahl, Wochentag, Monat und Kalenderwoche des Tages, daneben die aktuelle Mondphase als kleines Bild der echten Mondvorderseite; darunter gesetzliche Feiertage (Deutschland, NRW), Brauchtums- und christliche Tage sowie ausgewählte Gedenk- und Aktionstage. |
-| **Begrüßung** | Über den Einträgen eine zu Uhrzeit und Wochentag passende Begrüßung mit einem Spruch, bei jedem Aufruf zufällig gewählt. |
-| **Uhr** | Rote LED-Uhr mit Sekunden und dem Buchstaben der Zeitzone (A = MEZ, B = MESZ); Antippen wechselt auf UTC („Z“) und zurück. |
-| **Verzeichnis** | Nach Kategorien gegliedert (Rechner & Werkzeuge, Spiele); je Anwendung eine Schaltfläche mit Symbol, Name und Kurzbeschreibung. Je Kategorie stehen die ersten drei Einträge offen; der Rest klappt über einen Pfeil auf. Die Schnellsuche findet auch eingeklappte Einträge. |
-| **Zufallsspiel** | Ein Knopf am Anfang der Spiele öffnet ein zufällig gewähltes Spiel. |
-| **Menü** | Die drei Striche oben links klappen eine kurze Liste aller Anwendungen auf. |
-| **Schnellsuche** | Die Lupe öffnet ein Suchfeld; schon beim Tippen bleiben nur passende Einträge stehen (Name, Beschreibung und Stichworte, ohne Rücksicht auf Groß- und Kleinschreibung oder Umlaut-Schreibweise wie „ä“/„ae“). Escape leert das Feld. |
-| **Ich vertraue auf** | Unter den Kategorien Links zu Diensten, denen der Rechteinhaber vertraut (DuckDuckGo, Proton, Quad9, Signal, Firefox); die ersten drei stehen offen, der Rest klappt auf; unbezahlt, ohne Logos, öffnen in einem neuen Tab, ohne Weitergabe der Herkunftsseite. |
-| **Anzeige anpassen** | Über das Zahnrad lassen sich „Ich vertraue auf“ und die Kategorien ein- und ausblenden und die Darstellung wählen (Auto, Tag, Nacht). Die Auswahl wird nicht gespeichert. |
-| **Nachtmodus** | Dunkles Design „Kartentisch bei Nacht“, automatisch bei eingeschaltetem Dunkelmodus des Geräts. |
-| **Über btm404** | Das Strichmännchen über dem Schlusssatz führt zur Seite „Über btm404“ (https://www.btm404.de/About/). |
-| **Kontakt und Rechte** | Im Fuß: „Kontakt, Lob und Tadel“ per E-Mail an operator@btm404.de; „Nutzung und Rechte“ ist aufklappbar. |
-| **Datenschutz** | Zentraler Datenschutzhinweis für alle Anwendungen (Abschnitt `#datenschutz`); der erste Absatz steht sichtbar, der Rest ist aufklappbar und öffnet sich beim Aufruf über `#datenschutz` von selbst. |
-| **404-Seite** | Bei falscher Adresse (z. B. Groß- und Kleinschreibung) erscheint eine eigene Seite mit Links zu allen Anwendungen. Davor steht ein Fenster „Verbindungsaufbau“: Auf Knopfdruck wählt es sich wie ein altes 56k-Modem ein, mit im Browser erzeugtem Ton (keine Aufnahme); „Überspringen“ führt sofort zur Seite. |
-| **Als App** | Links unter dem Einleitungstext: Anleitung, wie sich die Seite über den Home-Bildschirm ohne Adressleiste öffnet (Web-App-Manifest); wo der Browser es anbietet, mit Knopf „Jetzt installieren“. |
-| **Offline** | Daneben legt „Jetzt herunterladen“ alle Seiten auf dem Gerät ab (etwa 3 MB), damit sie ohne Netz funktionieren; „Offline-Daten löschen“ entfernt sie wieder. Ohne diesen Klick wird nichts abgelegt. |
-| **Schreib mir** | Rechts daneben öffnet „Mail schreiben“ das Mailprogramm mit einer Nachricht an operator@btm404.de – für Ideen und gefundene Fehler. |
+| **Heute: Flaggen** | Flagge sehen, Land auf der Karte antippen, Steckbrief lesen |
+| **Heute: Hauptstädte** | Hauptstadt lesen, Land finden |
+| **Heute: Reise** | Über Nachbarländer ans Ziel, zum Beispiel von Deutschland nach Griechenland |
+| **Damals** | 59 Aufgaben zu alten Reichen, neun Karten von 1250 v. Chr. bis 1520, im Stil einer alten Landkarte |
+| **Auswahl** | Ganze Welt oder ein Erdteil, ein Zeitpunkt oder alle, „Leicht“, „Schwer“ oder frei erkunden |
+| **Chef kommt!** | Der rote Knopf zeigt sofort eine Tabelle. „Zurück“ oder Esc führt zurück. |
 
 ---
 
 ## Bedienung
 
-Eintrag antippen oder anklicken – die jeweilige Anwendung öffnet sich im selben
-Tab; Links unter „Ich vertraue auf“ öffnen in einem neuen Tab. Gruß, Deko, Kalender und
-Begrüßung richten sich nach Datum und Uhrzeit des Geräts. Die Seite funktioniert
-auch ohne JavaScript: Dann fehlen Lupe, Teilen-Knopf,
-Deko, Kalender samt Mond, Uhr, Begrüßung, Zufallsknopf und Offline-Funktion, der
-Gruß lautet „Übersicht“, alle Einträge bleiben erreichbar. Die Seite überträgt
-keine Daten und speichert nur auf ausdrücklichen Wunsch etwas auf dem Gerät: die
-Kopie der Seiten für die Offline-Nutzung, nie Eingaben. Manche Browser bauen von sich aus schon vor dem Anklicken
-eine Verbindung zu verlinkten Seiten auf; die Seite bittet per
-`x-dns-prefetch-control`, darauf zu verzichten, kann es aber nicht erzwingen.
+Land antippen. Mit zwei Fingern oder den Knöpfen zoomen, mit einem Finger verschieben. An der Tastatur: Karte ansteuern, Pfeiltasten verschieben, + und – zoomen, Enter wählt die Mitte.
+Das Spiel läuft ausschließlich im Browser; es wird nichts gespeichert und nichts übertragen.
 
 ---
 
 ## Annahmen & Grenzen
 
-Privates, nicht kommerzielles Angebot. Die verlinkten Rechner liefern
-unverbindliche Modellrechnungen; Einzelheiten stehen in der jeweiligen
-Anwendung. Empfehlungen sind unbezahlt; für Inhalte externer Seiten sind deren
-Anbieter verantwortlich.
+- Punkte: 3 beim ersten, 2 beim zweiten, 1 beim dritten Versuch. Verfehltes kommt am Ende einmal wieder, ohne Punkte. Reise: 3 Punkte für den kürzesten Weg ohne Fehler, 2 bei höchstens zwei Umwegen oder Fehlern, sonst 1.
+- Länder: 193 Mitglieder der Vereinten Nationen, dazu Vatikanstadt und Palästina (Beobachter) sowie Kosovo und Taiwan, deren Anerkennung umstritten ist. Die Krim ist der Ukraine zugeordnet, die Westsahara keinem Staat. Auswahl und Grenzen sind keine politische Aussage.
+- Reise: Es zählen Grenzen an Land. Ferne Gebiete wie Französisch-Guayana, Ceuta und Gibraltar zählen nicht.
+- Alte Reiche: Die Gebiete sind selbst gezeichnet und zeigen die ungefähre Ausdehnung. Größen sind an dieser Karte gemessen, Einwohnerzahlen sind Schätzungen. Küsten und Flüsse sind die von heute.
+- Zeichen der Reiche: Symbole aus Münzen, Bauten und Bannern, neu gezeichnet. Nationalflaggen gab es damals nicht.
+- Zufallsquelle: `crypto.getRandomValues` mit Verwerfungsverfahren.
+- Bewusst ohne Bestwerte. Der Punktestand gilt nur, solange die Seite offen ist.
+- Ohne Sicht auf die Karte ist das Spiel nicht spielbar.
 
-Der Kalender rechnet offline: bewegliche Tage aus dem Ostersonntag (Osterformel
-nach Gauß, geprüft für 2026–2035), wochentagsgebundene Tage nach Regel. Gedenk-
-und Aktionstage: nur Datum und Name, eigene Auswahl harmloser, unpolitischer
-Tage, abgeglichen mit der Wikipedia-Seite „Liste von Gedenk- und Aktionstagen“
-(Stand 19.12.2026), kuriose Tage nach der Übersicht „Kuriose Feiertage“ von
-karrierebibel.de (Stand 20.12.2026). Die Mondphase ist eine Näherung über den mittleren
-synodischen Monat (29,53 Tage ab dem Neumond vom 6.1.2000) und kann um bis zu
-einen Tag von den Mondkalendern abweichen. Mondbild: berechnet aus der Mondkarte
-des Lunar Reconnaissance Orbiter (NASA’s Scientific Visualization Studio, CGI Moon
-Kit); die NASA steht in keiner Verbindung zu dieser Seite. Zufall für Begrüßung und Zufallsspiel über
-`crypto.getRandomValues` mit Verwerfungsverfahren.
+---
 
-Offline: Mit Netz wird immer die aktuelle Fassung geladen, die abgelegte Kopie
-dient nur ohne Netz. Safari löscht sie im Browser-Tab nach etwa sieben Tagen ohne
-Besuch (in der App vom Home-Bildschirm nicht); im privaten Modus steht die
-Funktion je nach Browser nicht zur Verfügung.
+## Datenquellen (fest eingebaut, kein Abruf)
+
+- Karte: Natural Earth, gemeinfrei, vereinfacht.
+- Einwohner 2025: Weltbank, World Development Indicators, Population total, CC BY 4.0, gerundet. Taiwan und Vatikanstadt: The World Factbook.
+- Flächen und Gründungsdaten: The World Factbook, Stand September 2026, gerundet; Texte eigene.
+- Flaggen: country-flag-icons, MIT-Lizenz, Farben teils angepasst, siehe [FLAGGEN-LIZENZ.txt](FLAGGEN-LIZENZ.txt).
 
 ---
 
 ## Technik
 
-- Eine einzige HTML-Datei, reines HTML/CSS/JavaScript, keine Frameworks; JavaScript nur für Schnellsuche, Teilen-Knopf, Gruß, Deko, Kalender mit Mondphase, Uhr, Begrüßung, Zufallsspiel, das Aufklappen des Datenschutzes, den Installationsknopf und die Offline-Funktion. Dazu `404.html`.
-- `sw.js` (Service Worker) wird nur nach „Jetzt herunterladen“ (Offline) registriert; er beantwortet nur Abrufe der eigenen Seiten.
+- Eine einzige HTML-Datei, reines HTML/CSS/JavaScript, keine Frameworks.
+- Karte auf einer Zeichenfläche (Canvas); vollständig offline lauffähig.
+- Keine Cookies, keine Speicherung auf dem Gerät, kein Tracking.
 - Strenge Content Security Policy: Die Seite darf nichts von außen nachladen.
-- `manifest.json` für die App-Ansicht; `og.png` ist das Vorschaubild für Messenger, `apple-touch-icon.png`, `icon-192.png` und `icon-512.png` sind die Symbole für den Home-Bildschirm aller Seiten.
-- Schriften als Teilmenge direkt eingebettet; keine externen Abrufe.
-- Keine Cookies, kein Tracking, keine Speicherung auf dem Gerät ohne ausdrücklichen Wunsch (Offline-Funktion).
+- Hell- und Dunkelmodus (folgt der Geräteeinstellung, im Zahnrad umschaltbar).
 - `index.html` ist minifiziert.
 
 ---
 
 ## Schriften
 
-- Saira Stencil One – © 2019 The Saira Stencil Project Authors, SIL Open Font License 1.1.
-- Barlow Condensed – © 2017 The Barlow Project Authors, SIL Open Font License 1.1.
-
+Barlow Condensed – © 2017 The Barlow Project Authors, Cinzel – © 2020 The Cinzel Project Authors, Cormorant Garamond – © 2015 The Cormorant Project Authors, SIL Open Font License 1.1.
 Siehe [OFL.txt](OFL.txt).
 
 ---
 
 © 2026 tangomike. Alle Rechte vorbehalten – auch an Logo, Favicon, Grafiken, Texten und Gestaltung sowie an den Zeichen „btm404“ und „tangomike“; jede Verwendung, auch auszugsweise oder zum Training von Software, nur mit schriftlicher Genehmigung. Siehe [LICENSE](LICENSE).
 Privates, nicht kommerzielles Angebot. Kontakt, Lob und Tadel: operator@btm404.de
+[Übersicht & Datenschutz](https://www.btm404.de/)
